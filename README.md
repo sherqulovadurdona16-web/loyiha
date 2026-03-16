@@ -1,0 +1,2 @@
+# loyiha
+Onlayn navbat tizimi
